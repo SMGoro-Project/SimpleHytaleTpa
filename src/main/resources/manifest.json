@@ -1,0 +1,15 @@
+{
+  "Group": "IMC.RE",
+  "Name": "SimpleHytaleTpa",
+  "Version": "1.0.0",
+  "Authors": [
+    {
+      "Name": "RenYuan Li",
+      "Email": "1593713272@qq.com",
+      "Url": "https://rymc.ltd/"
+    }
+  ],
+  "Website": "https://IMC.RE/",
+  "Main": "re.imc.hytale.tpa.SimpleHytaleTpa",
+  "ServerVersion": "*"
+}
